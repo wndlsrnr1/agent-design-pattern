@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["node"]
+  },
+  "include": [
+    "01-prompts-chaining/*.ts",
+    "02-routing-patterns/*.ts",
+    "03-paralleization/*.ts",
+    "04-reflection/example-code/typescript/*.ts",
+    "04-reflection/practice/*.ts",
+    "05-tool/practice/*.ts",
+    "05-tool/typescript/*.ts",
+    "06-planning-patterns/*.ts",
+    "07-multi-agent-collaboration/*.ts",
+    "08-memory-management/*.ts",
+    "09-learning-and-adaptation/*.ts",
+    "10-model-context-protocol/*.ts",
+    "shared/*.ts",
+    "11-goal-setting-and-monitoring/*.ts",
+    "12-exception-handling-and-recovery/*.ts",
+    "13-human-in-the-loop/*.ts",
+    "14-knowledge-retrieval-rag/*.ts",
+    "15-inter-agent-communication-a2a/*.ts",
+    "16-resource-aware-optimization/*.ts",
+    "17-reasoning-techniques/*.ts",
+    "18-guardrails-safety-patterns/*.ts",
+    "19-evaluation-and-monitoring/*.ts",
+    "20-prioritization/*.ts",
+    "21-agentic-mission-control/*.ts"
+  ]
+}

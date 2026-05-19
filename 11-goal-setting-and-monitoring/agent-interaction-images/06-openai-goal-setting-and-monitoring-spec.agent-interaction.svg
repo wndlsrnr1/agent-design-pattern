@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="openai-goal-setting-and-monitoring.spec.ts">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e1ddd4" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="#f6f3eb"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#grid)" opacity="0.45"/>
+  
+    <text x="72" y="84" font-size="44" font-weight="900" fill="#243036">openai-goal-setting-and-monitoring.spec.ts</text>
+    <text x="74" y="124" font-size="24" font-weight="600" fill="#5e6a71">실제 네트워크 없이 FakeRunner, InMemoryStore, deterministic evaluator로 workflow 계약을 검증</text>
+  
+  
+        
+    <g>
+      <ellipse cx="245" cy="613" rx="112" ry="24" fill="#d9d1c4" opacity="0.65"/>
+      <rect x="147" y="310" width="196" height="292" rx="70" fill="#687782" opacity="0.88" stroke="#243036" stroke-width="3"/>
+      <circle cx="245" cy="283" r="62" fill="#fff7e4" stroke="#243036" stroke-width="3"/>
+      <circle cx="223" cy="277" r="6" fill="#243036"/>
+      <circle cx="267" cy="277" r="6" fill="#243036"/>
+      <path d="M225 303 Q245 317 265 303" fill="none" stroke="#243036" stroke-width="4" stroke-linecap="round"/>
+      <path d="M167 393 C121 399 121 470 169 475" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <path d="M323 393 C371 399 371 470 323 475" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <rect x="121" y="357" width="248" height="74" rx="22" fill="#ffffff" opacity="0.86"/>
+      <text x="245" y="389" text-anchor="middle" font-size="24" font-weight="900" fill="#243036">Test Runner</text>
+      <text x="245" y="415" text-anchor="middle" font-size="18" font-weight="650" fill="#5e6a71">검증을 지휘하는 사람 객체</text>
+      
+        <rect x="127" y="428" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="143" y="451" font-size="18" font-weight="650" fill="#243036">node:test</text>
+      
+
+        <rect x="127" y="460" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="143" y="483" font-size="18" font-weight="650" fill="#243036">assert</text>
+      
+      
+        <rect x="127" y="516" width="236" height="28" rx="10" fill="#687782" opacity="0.16"/>
+        <text x="143" y="539" font-size="18" font-weight="700" fill="#243036">test(...)</text>
+      
+    </g>
+  
+        
+    <g>
+      <ellipse cx="715" cy="613" rx="112" ry="24" fill="#d9d1c4" opacity="0.65"/>
+      <rect x="617" y="310" width="196" height="292" rx="70" fill="#4d9a99" opacity="0.88" stroke="#243036" stroke-width="3"/>
+      <circle cx="715" cy="283" r="62" fill="#fff7e4" stroke="#243036" stroke-width="3"/>
+      <circle cx="693" cy="277" r="6" fill="#243036"/>
+      <circle cx="737" cy="277" r="6" fill="#243036"/>
+      <path d="M695 303 Q715 317 735 303" fill="none" stroke="#243036" stroke-width="4" stroke-linecap="round"/>
+      <path d="M637 393 C591 399 591 470 639 475" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <path d="M793 393 C841 399 841 470 793 475" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <rect x="591" y="357" width="248" height="74" rx="22" fill="#ffffff" opacity="0.86"/>
+      <text x="715" y="389" text-anchor="middle" font-size="24" font-weight="900" fill="#243036">FakeRunner</text>
+      <text x="715" y="415" text-anchor="middle" font-size="18" font-weight="650" fill="#5e6a71">모델 호출 대역 객체</text>
+      
+        <rect x="597" y="428" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="613" y="451" font-size="18" font-weight="650" fill="#243036">agent.name 검사</text>
+      
+
+        <rect x="597" y="460" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="613" y="483" font-size="18" font-weight="650" fill="#243036">finalOutput 반환</text>
+      
+      
+        <rect x="597" y="516" width="236" height="28" rx="10" fill="#4d9a99" opacity="0.16"/>
+        <text x="613" y="539" font-size="18" font-weight="700" fill="#243036">run()</text>
+      
+    </g>
+  
+        
+    <g>
+      <ellipse cx="1195" cy="613" rx="112" ry="24" fill="#d9d1c4" opacity="0.65"/>
+      <rect x="1097" y="310" width="196" height="292" rx="70" fill="#d99b43" opacity="0.88" stroke="#243036" stroke-width="3"/>
+      <circle cx="1195" cy="283" r="62" fill="#fff7e4" stroke="#243036" stroke-width="3"/>
+      <circle cx="1173" cy="277" r="6" fill="#243036"/>
+      <circle cx="1217" cy="277" r="6" fill="#243036"/>
+      <path d="M1175 303 Q1195 317 1215 303" fill="none" stroke="#243036" stroke-width="4" stroke-linecap="round"/>
+      <path d="M1117 393 C1071 399 1071 470 1119 475" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <path d="M1273 393 C1321 399 1321 470 1273 475" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <rect x="1071" y="357" width="248" height="74" rx="22" fill="#ffffff" opacity="0.86"/>
+      <text x="1195" y="389" text-anchor="middle" font-size="18" font-weight="900" fill="#243036">Workflow Under Test</text>
+      <text x="1195" y="415" text-anchor="middle" font-size="18" font-weight="650" fill="#5e6a71">4개 예제 workflow</text>
+      
+        <rect x="1077" y="428" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="1093" y="451" font-size="18" font-weight="650" fill="#243036">persisted</text>
+      
+
+        <rect x="1077" y="460" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="1093" y="483" font-size="18" font-weight="650" fill="#243036">goalMet</text>
+      
+
+        <rect x="1077" y="492" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="1093" y="515" font-size="18" font-weight="650" fill="#243036">approved</text>
+      
+
+        <rect x="1077" y="524" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="1093" y="547" font-size="18" font-weight="650" fill="#243036">status</text>
+      
+      
+        <rect x="1077" y="580" width="236" height="28" rx="10" fill="#d99b43" opacity="0.16"/>
+        <text x="1093" y="603" font-size="18" font-weight="700" fill="#243036">runOpenAi...()</text>
+      
+    </g>
+  
+        
+    <g>
+      <path d="M370 455 C464 345 464 525 558 455" fill="none" stroke="#4d9a99" stroke-width="16" stroke-linecap="round" opacity="0.23"/>
+      <path d="M370 455 C464 345 464 525 558 455" fill="none" stroke="#4d9a99" stroke-width="4" stroke-linecap="round"/>
+      <rect x="288" y="393" width="352" height="52" rx="18" fill="#ffffff" stroke="#4d9a99" stroke-width="3"/>
+      <text x="464" y="428" text-anchor="middle" font-size="22" font-weight="800" fill="#243036">network 차단</text>
+    </g>
+  
+        
+    <g>
+      <path d="M838 455 C938 345 938 525 1038 455" fill="none" stroke="#d99b43" stroke-width="16" stroke-linecap="round" opacity="0.23"/>
+      <path d="M838 455 C938 345 938 525 1038 455" fill="none" stroke="#d99b43" stroke-width="4" stroke-linecap="round"/>
+      <rect x="762" y="393" width="352" height="52" rx="18" fill="#ffffff" stroke="#d99b43" stroke-width="3"/>
+      <text x="938" y="428" text-anchor="middle" font-size="22" font-weight="800" fill="#243036">계약 출력 주입</text>
+    </g>
+  
+        
+    <rect x="265" y="665" width="240" height="52" rx="26" fill="#e7f4ed" stroke="#c9d1c7" stroke-width="2"/>
+    <text x="385" y="698.3333333333334" text-anchor="middle" font-size="22" font-weight="700" fill="#4f8f6f">목표 저장 검증</text>
+  
+        
+    <rect x="525" y="665" width="250" height="52" rx="26" fill="#fff1d8" stroke="#c9d1c7" stroke-width="2"/>
+    <text x="650" y="698.3333333333334" text-anchor="middle" font-size="22" font-weight="700" fill="#d99b43">반복 제한 검증</text>
+  
+        
+    <rect x="795" y="665" width="265" height="52" rx="26" fill="#f0e9fb" stroke="#c9d1c7" stroke-width="2"/>
+    <text x="927.5" y="698.3333333333334" text-anchor="middle" font-size="22" font-weight="700" fill="#8267a7">feedback revision</text>
+  
+        
+    <rect x="1080" y="665" width="270" height="52" rx="26" fill="#fae0dc" stroke="#c9d1c7" stroke-width="2"/>
+    <text x="1215" y="698.3333333333334" text-anchor="middle" font-size="22" font-weight="700" fill="#c85c52">escalation 검증</text>
+  
+        
+    <g>
+      <rect x="88" y="767" width="1444" height="155" rx="28" fill="#d9d1c4" opacity="0.55"/>
+      <rect x="78" y="755" width="1444" height="155" rx="28" fill="#fffdf7" stroke="#c9d1c7" stroke-width="3"/>
+      <rect x="78" y="755" width="1444" height="54" rx="28" fill="#687782" opacity="0.96"/>
+      <text x="106" y="791" font-size="25" font-weight="800" fill="#ffffff">코드 독해 포인트</text>
+      <text x="106" y="841" font-size="24" font-weight="500" fill="#243036">테스트는 모델 품질이 아니라 TypeScript 계약과 상태 전이를 검증합니다.</text>
+<text x="106" y="873" font-size="24" font-weight="500" fill="#243036">FakeRunner가 Agent 이름과 prompt를 확인하고, JSON finalOutput을 주입해 parser와 loop branch를 좁게</text>
+<text x="106" y="905" font-size="24" font-weight="500" fill="#243036">검증합니다.</text>
+    </g>
+  
+      
+</svg>

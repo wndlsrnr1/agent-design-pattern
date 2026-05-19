@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="openai-goal-monitoring-log.ts">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e1ddd4" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="#f6f3eb"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#grid)" opacity="0.45"/>
+  
+    <text x="72" y="84" font-size="44" font-weight="900" fill="#243036">openai-goal-monitoring-log.ts</text>
+    <text x="74" y="124" font-size="24" font-weight="600" fill="#5e6a71">각 workflow가 주입받은 logger로 state/request/response 한 줄 기록을 남기게 하는 공통 출력 경계</text>
+  
+  
+        
+    <g>
+      <ellipse cx="280" cy="633" rx="112" ry="24" fill="#d9d1c4" opacity="0.65"/>
+      <rect x="182" y="330" width="196" height="292" rx="70" fill="#4f7cac" opacity="0.88" stroke="#243036" stroke-width="3"/>
+      <circle cx="280" cy="303" r="62" fill="#fff7e4" stroke="#243036" stroke-width="3"/>
+      <circle cx="258" cy="297" r="6" fill="#243036"/>
+      <circle cx="302" cy="297" r="6" fill="#243036"/>
+      <path d="M260 323 Q280 337 300 323" fill="none" stroke="#243036" stroke-width="4" stroke-linecap="round"/>
+      <path d="M202 413 C156 419 156 490 204 495" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <path d="M358 413 C406 419 406 490 358 495" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <rect x="156" y="377" width="248" height="74" rx="22" fill="#ffffff" opacity="0.86"/>
+      <text x="280" y="409" text-anchor="middle" font-size="24" font-weight="900" fill="#243036">Workflow 객체들</text>
+      <text x="280" y="435" text-anchor="middle" font-size="18" font-weight="650" fill="#5e6a71">goal / monitor / reviewer / risk</text>
+      
+        <rect x="162" y="448" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="178" y="471" font-size="18" font-weight="650" fill="#243036">state</text>
+      
+
+        <rect x="162" y="480" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="178" y="503" font-size="18" font-weight="650" fill="#243036">request</text>
+      
+
+        <rect x="162" y="512" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="178" y="535" font-size="18" font-weight="650" fill="#243036">response</text>
+      
+      
+        <rect x="162" y="568" width="236" height="28" rx="10" fill="#4f7cac" opacity="0.16"/>
+        <text x="178" y="591" font-size="18" font-weight="700" fill="#243036">logger?.(...)</text>
+      
+    </g>
+  
+        
+    <g>
+      <ellipse cx="805" cy="633" rx="112" ry="24" fill="#d9d1c4" opacity="0.65"/>
+      <rect x="707" y="330" width="196" height="292" rx="70" fill="#4f8f6f" opacity="0.88" stroke="#243036" stroke-width="3"/>
+      <circle cx="805" cy="303" r="62" fill="#fff7e4" stroke="#243036" stroke-width="3"/>
+      <circle cx="783" cy="297" r="6" fill="#243036"/>
+      <circle cx="827" cy="297" r="6" fill="#243036"/>
+      <path d="M785 323 Q805 337 825 323" fill="none" stroke="#243036" stroke-width="4" stroke-linecap="round"/>
+      <path d="M727 413 C681 419 681 490 729 495" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <path d="M883 413 C931 419 931 490 883 495" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <rect x="681" y="377" width="248" height="74" rx="22" fill="#ffffff" opacity="0.86"/>
+      <text x="805" y="409" text-anchor="middle" font-size="21" font-weight="900" fill="#243036">PreviewFormatter</text>
+      <text x="805" y="435" text-anchor="middle" font-size="18" font-weight="650" fill="#5e6a71">순수 변환 객체</text>
+      
+        <rect x="687" y="448" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="703" y="471" font-size="18" font-weight="650" fill="#243036">unknown value</text>
+      
+
+        <rect x="687" y="480" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="703" y="503" font-size="18" font-weight="650" fill="#243036">maxLength = 140</text>
+      
+      
+        <rect x="687" y="536" width="236" height="28" rx="10" fill="#4f8f6f" opacity="0.16"/>
+        <text x="703" y="559" font-size="15" font-weight="700" fill="#243036">toGoalMonitoringLogPreview()</text>
+      
+    </g>
+  
+        
+    <g>
+      <ellipse cx="1310" cy="633" rx="112" ry="24" fill="#d9d1c4" opacity="0.65"/>
+      <rect x="1212" y="330" width="196" height="292" rx="70" fill="#8267a7" opacity="0.88" stroke="#243036" stroke-width="3"/>
+      <circle cx="1310" cy="303" r="62" fill="#fff7e4" stroke="#243036" stroke-width="3"/>
+      <circle cx="1288" cy="297" r="6" fill="#243036"/>
+      <circle cx="1332" cy="297" r="6" fill="#243036"/>
+      <path d="M1290 323 Q1310 337 1330 323" fill="none" stroke="#243036" stroke-width="4" stroke-linecap="round"/>
+      <path d="M1232 413 C1186 419 1186 490 1234 495" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <path d="M1388 413 C1436 419 1436 490 1388 495" fill="none" stroke="#243036" stroke-width="13" stroke-linecap="round"/>
+      <rect x="1186" y="377" width="248" height="74" rx="22" fill="#ffffff" opacity="0.86"/>
+      <text x="1310" y="409" text-anchor="middle" font-size="24" font-weight="900" fill="#243036">Logger Sink</text>
+      <text x="1310" y="435" text-anchor="middle" font-size="18" font-weight="650" fill="#5e6a71">출력 담당 사람 객체</text>
+      
+        <rect x="1192" y="448" width="236" height="28" rx="10" fill="#ffffff" opacity="0.72"/>
+        <text x="1208" y="471" font-size="18" font-weight="650" fill="#243036">message: string</text>
+      
+      
+        <rect x="1192" y="504" width="236" height="28" rx="10" fill="#8267a7" opacity="0.16"/>
+        <text x="1208" y="527" font-size="18" font-weight="700" fill="#243036">console / test array</text>
+      
+    </g>
+  
+        
+    <g>
+      <path d="M405 460 C526.5 350 526.5 530 648 460" fill="none" stroke="#4f8f6f" stroke-width="16" stroke-linecap="round" opacity="0.23"/>
+      <path d="M405 460 C526.5 350 526.5 530 648 460" fill="none" stroke="#4f8f6f" stroke-width="4" stroke-linecap="round"/>
+      <rect x="350.5" y="398" width="352" height="52" rx="18" fill="#ffffff" stroke="#4f8f6f" stroke-width="3"/>
+      <text x="526.5" y="433" text-anchor="middle" font-size="22" font-weight="800" fill="#243036">긴 prompt/output 압축</text>
+    </g>
+  
+        
+    <g>
+      <path d="M930 460 C1040 350 1040 530 1150 460" fill="none" stroke="#8267a7" stroke-width="16" stroke-linecap="round" opacity="0.23"/>
+      <path d="M930 460 C1040 350 1040 530 1150 460" fill="none" stroke="#8267a7" stroke-width="4" stroke-linecap="round"/>
+      <rect x="864" y="398" width="352" height="52" rx="18" fill="#ffffff" stroke="#8267a7" stroke-width="3"/>
+      <text x="1040" y="433" text-anchor="middle" font-size="22" font-weight="800" fill="#243036">한 줄 message 전달</text>
+    </g>
+  
+        
+    <g>
+      <rect x="88" y="747" width="1444" height="175" rx="28" fill="#d9d1c4" opacity="0.55"/>
+      <rect x="78" y="735" width="1444" height="175" rx="28" fill="#fffdf7" stroke="#c9d1c7" stroke-width="3"/>
+      <rect x="78" y="735" width="1444" height="54" rx="28" fill="#687782" opacity="0.96"/>
+      <text x="106" y="771" font-size="25" font-weight="800" fill="#ffffff">코드 독해 포인트</text>
+      <text x="106" y="821" font-size="24" font-weight="500" fill="#243036">GoalMonitoringLogger는 (message: string) =&gt; void 타입입니다. 실제 출력 방식은 주입한 caller가 소유합니다.</text>
+<text x="106" y="853" font-size="24" font-weight="500" fill="#243036">toGoalMonitoringLogPreview()는 공백을 압축하고 maxLength를 넘기면 ...로 자릅니다.</text>
+<text x="106" y="885" font-size="24" font-weight="500" fill="#243036">spec은 writeGoalMonitoringLog 사용 없이 각 workflow가 logger?.(...)를 직접 호출하는지 검증합니다.</text>
+    </g>
+  
+      
+</svg>

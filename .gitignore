@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+
+# Environment
+.env
+.env.modules
+.env.local
+
+# Build outputs
+client/dist/
+server/dist/
+server/dist-local/
+dist/
+build/
+tools/generated/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+.co[d]ex/
+.sisyphu[s]/
+
+# TypeScript incremental cache
+*.tsbuildinfo
+
+
+# python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# copyrighted/local source material
+*.pdf

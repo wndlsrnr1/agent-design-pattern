@@ -1,0 +1,26 @@
+{
+  "name": "modules",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p ./tsconfig.json",
+    "test": "node --test --experimental-strip-types ./01-prompts-chaining/*.spec.ts ./03-paralleization/*.spec.ts ./05-tool/practice/*.spec.ts ./05-tool/typescript/*.spec.ts ./06-planning-patterns/*.spec.ts ./07-multi-agent-collaboration/*.spec.ts ./08-memory-management/*.spec.ts ./09-learning-and-adaptation/*.spec.ts ./10-model-context-protocol/*.spec.ts ./shared/*.spec.ts ./11-goal-setting-and-monitoring/*.spec.ts ./12-exception-handling-and-recovery/*.spec.ts ./13-human-in-the-loop/*.spec.ts ./14-knowledge-retrieval-rag/*.spec.ts ./15-inter-agent-communication-a2a/*.spec.ts ./16-resource-aware-optimization/*.spec.ts ./17-reasoning-techniques/*.spec.ts ./18-guardrails-safety-patterns/*.spec.ts ./19-evaluation-and-monitoring/*.spec.ts ./20-prioritization/*.spec.ts ./21-agentic-mission-control/*.spec.ts",
+    "test:reflection-baseline": "node --test --experimental-strip-types ./04-reflection/example-code/typescript/*.spec.ts"
+  },
+  "dependencies": {
+    "@google/adk": "^0.3.0",
+    "@google/genai": "^1.42.0",
+    "@langchain/core": "^0.3.79",
+    "@langchain/openai": "^0.6.11",
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "@openai/agents": "^0.3.0",
+    "langchain": "^0.3.37",
+    "openai": "^6.4.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.2"
+  }
+}
