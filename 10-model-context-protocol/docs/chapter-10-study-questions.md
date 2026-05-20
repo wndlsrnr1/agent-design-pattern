@@ -2,16 +2,16 @@
 
 ## 범위 확인
 
-이 문제 세트는 the Agentic Design Patterns book의 Chapter 10, 167-182쪽을 1차 근거로 작성했다. 보조 범위는 `10-model-context-protocol/README.md`, 10장 설명 문서 3개, 그리고 로컬 OpenAI TypeScript MCP 예제이며, 전체 30문제 중 24문제는 교재 내용 중심, 6문제는 코드 적용 중심으로 구성했다.
+이 문제 세트는 the Agentic Design Patterns book의 Chapter 10, 167-182쪽을 1차 근거로 작성했습니다. 보조 범위는 `10-model-context-protocol/README.md`, 10장 설명 문서 3개, 그리고 로컬 OpenAI TypeScript MCP 예제이며, 전체 30문제 중 24문제는 교재 내용 중심, 6문제는 코드 적용 중심으로 구성했습니다.
 
 ## 핵심 개념 요약
 
-- MCP는 LLM 기반 agent가 외부 데이터, 소프트웨어, 운영 작업에 표준 방식으로 접근하도록 돕는 client-server protocol이다.
-- function calling은 특정 애플리케이션 안의 미리 정의된 함수 호출에 가깝고, MCP는 외부 capability를 발견하고 재사용하는 더 넓은 통신 표준이다.
-- MCP server는 tools, resources, prompts를 공개하고, MCP client는 이를 발견하고 호출해 LLM의 의도를 외부 실행으로 연결한다.
-- MCP를 잘 쓰려면 단순히 기존 API를 감싸는 데서 멈추지 않고, agent가 이해할 수 있는 입력과 출력을 설계해야 한다.
-- 보안, 권한, 오류 처리, transport 방식, tool surface 제한은 MCP 기반 agent 시스템의 안정성과 안전성에 직접 연결된다.
-- 10장 로컬 TypeScript 예제는 tool discovery, stdio filesystem server, Streamable HTTP greeting server를 통해 교재의 MCP 개념을 OpenAI Agents SDK 흐름으로 옮겨 보여준다.
+- MCP는 LLM 기반 agent가 외부 데이터, 소프트웨어, 운영 작업에 표준 방식으로 접근하도록 돕는 client-server protocol입니다.
+- function calling은 특정 application 안의 미리 정의된 함수 호출에 가깝고, MCP는 외부 capability를 발견하고 재사용하는 더 넓은 통신 표준입니다.
+- MCP server는 tools, resources, prompts를 공개하고, MCP client는 이를 발견하고 호출해 LLM의 의도를 외부 실행으로 연결합니다.
+- MCP를 잘 쓰려면 단순히 기존 API를 감싸는 데서 멈추지 않고, agent가 이해할 수 있는 입력과 출력을 설계해야 합니다.
+- 보안, 권한, 오류 처리, transport 방식, tool surface 제한은 MCP 기반 agent 시스템의 안정성과 안전성에 직접 연결됩니다.
+- 10장 로컬 TypeScript 예제는 tool discovery, stdio filesystem server, Streamable HTTP greeting server를 통해 교재의 MCP 개념을 OpenAI Agents SDK 흐름으로 옮겨 보여줍니다.
 
 ## 문제 세트
 
@@ -135,7 +135,7 @@ E. function calling은 client-server architecture이고 MCP는 one-to-one applic
 
 문항: 본문 기준으로 function calling이 주로 적합한 상황과 MCP가 더 적합한 상황을 각각 간단히 설명하라.
 
-정답: function calling은 고정된 소수의 특정 함수만 필요한 단순 애플리케이션에 적합하다. MCP는 다양한 외부 도구와 데이터 소스를 발견하고 재사용해야 하는 복잡하고 상호 연결된 agentic system에 더 적합하다.
+정답: function calling은 고정된 소수의 특정 함수만 필요한 단순 application에 적합하다. MCP는 다양한 외부 도구와 데이터 소스를 발견하고 재사용해야 하는 복잡하고 상호 연결된 agentic system에 더 적합하다.
 
 해설: Chapter 10은 simple applications에는 specific tools가 충분할 수 있지만, 복잡한 AI system에는 MCP 같은 universal standard가 중요하다고 정리한다.
 
@@ -617,4 +617,4 @@ E. function calling과 MCP를 동일한 이름의 함수로 합친다.
 
 ## 총평
 
-이 문제 세트는 Chapter 10의 MCP 개념을 먼저 이해하고, 그 개념이 로컬 OpenAI TypeScript 예제에서 어떻게 구현 책임으로 옮겨졌는지 확인하도록 구성했다. 복습할 때는 MCP와 function calling의 차이, client-server 구조, tools/resources/prompts 구분, agent-friendly API 설계, security와 transport, filesystem/FastMCP 예제의 연결 방식을 중점적으로 보면 좋다.
+이 문제 세트는 Chapter 10의 MCP 개념을 먼저 이해하고, 그 개념이 로컬 OpenAI TypeScript 예제에서 어떻게 구현 책임으로 옮겨졌는지 확인하도록 구성했습니다. 복습할 때는 MCP와 function calling의 차이, client-server 구조, tools/resources/prompts 구분, agent-friendly API 설계, security와 transport, filesystem/FastMCP 예제의 연결 방식을 중점적으로 보면 좋습니다.

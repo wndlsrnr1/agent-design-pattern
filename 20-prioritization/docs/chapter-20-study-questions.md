@@ -2,16 +2,16 @@
 
 ## 범위 확인
 
-이 문제 세트는 the Agentic Design Patterns book의 Chapter 20(325-334쪽), `20-prioritization/README.md`, 그리고 OpenAI 예제 코드와 설명 문서를 근거로 작성했다. 문제 1-24는 Prioritization 패턴의 개념을 중심으로, 문제 25-30은 같은 개념이 코드에서 어떻게 표현되는지를 중심으로 점검한다.
+이 문제 세트는 the Agentic Design Patterns book의 Chapter 20(325-334쪽), `20-prioritization/README.md`, 그리고 OpenAI 예제 코드와 설명 문서를 근거로 작성했습니다. 문제 1-24는 Prioritization 패턴의 개념을 중심으로, 문제 25-30은 같은 개념이 코드에서 어떻게 표현되는지를 중심으로 점검합니다.
 
 ## 핵심 개념 요약
 
-- Prioritization은 agent가 여러 가능한 action, 목표, task 중 무엇을 먼저 할지 정하는 패턴이다.
-- 복잡하고 동적인 환경에서는 자원, 긴급도, 중요도, 의존성, deadline을 기준으로 우선순위를 정해야 한다.
-- 우선순위는 high-level objective 선택, task ordering, tool/action 선택, resource allocation 등 여러 층위에서 발생한다.
-- 긴급 요청, 장애, critical issue는 높은 우선순위로 다루고, 정보가 부족하면 합리적인 default policy가 필요하다.
-- Project Manager agent 예제는 task 생성, priority 배정, 담당자 배정, task 목록 확인의 순서로 우선순위를 구현한다.
-- Prioritization은 효율성과 운영 robustness를 높이지만, 기준이 불명확하면 편향되거나 중요한 일을 놓칠 수 있다.
+- Prioritization은 agent가 여러 가능한 action, 목표, task 중 무엇을 먼저 할지 정하는 패턴입니다.
+- 복잡하고 동적인 환경에서는 자원, 긴급도, 중요도, 의존성, deadline을 기준으로 우선순위를 정해야 합니다.
+- 우선순위는 high-level objective 선택, task ordering, tool/action 선택, resource allocation 등 여러 층위에서 발생합니다.
+- 긴급 요청, 장애, critical issue는 높은 우선순위로 다루고, 정보가 부족하면 합리적인 default policy가 필요합니다.
+- Project Manager agent 예제는 task 생성, priority 배정, 담당자 배정, task 목록 확인의 순서로 우선순위를 구현합니다.
+- Prioritization은 효율성과 운영 robustness를 높이지만, 기준이 불명확하면 편향되거나 중요한 일을 놓칠 수 있습니다.
 
 ## 문제 세트
 
@@ -359,4 +359,4 @@ D. snapshot을 모델 내부에 숨기기 위해서다.
 
 ## 총평
 
-이 문제 세트는 Chapter 20의 task 우선순위, 긴급도, 중요도, default policy, 담당자 배정, task snapshot, Project Manager agent 흐름을 내용 중심으로 점검한다. 복습할 때는 "무엇을 먼저 해야 하는가", "그 판단 근거는 무엇인가", "상태와 책임이 어디에 남는가"를 중심으로 정리하면 좋다.
+이 문제 세트는 Chapter 20의 task 우선순위, 긴급도, 중요도, default policy, 담당자 배정, task snapshot, Project Manager agent 흐름을 내용 중심으로 점검합니다. 복습할 때는 "무엇을 먼저 해야 하는가", "그 판단 근거는 무엇인가", "상태와 책임이 어디에 남는가"를 중심으로 정리하면 좋습니다.

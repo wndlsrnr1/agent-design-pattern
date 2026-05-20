@@ -1,6 +1,6 @@
 # CrewAI Blog Crew Code Explanation
 
-확인한 범위: the Agentic Design Patterns book Chapter 7, PDF 119-121쪽의 `Hands-On code (Crew AI)` 코드 예시입니다.
+확인한 범위: Agentic Design Patterns 책 7장, PDF 119-121쪽의 `Hands-On code (Crew AI)` 코드 예시입니다.
 
 ## 1단계. 코드 이해를 위한 가장 기초 개념
 
@@ -62,7 +62,7 @@ CrewAI에서 `writer` agent가 `research_task` 결과를 보고 글을 쓰려면
 
 ## 3단계. 선택한 코드 범위에 대한 쉬운 설명
 
-선택한 코드 범위는 the Agentic Design Patterns book Chapter 7, PDF 119-121쪽의 CrewAI blog creation crew 전체입니다. 확인한 코드 블록은 imports, `setup_environment`, `main`, LLM 생성, 두 agent 생성, 두 task 생성, `Crew` 생성, `kickoff()` 실행, 예외 처리, `if __name__ == "__main__"` 실행부입니다.
+선택한 코드 범위는 Agentic Design Patterns 책 7장, PDF 119-121쪽의 CrewAI blog creation crew 전체입니다. 확인한 코드 블록은 imports, `setup_environment`, `main`, LLM 생성, 두 agent 생성, 두 task 생성, `Crew` 생성, `kickoff()` 실행, 예외 처리, `if __name__ == "__main__"` 실행부입니다.
 
 먼저 import 블록은 필요한 도구를 가져옵니다. `os`는 환경 변수 확인에 쓰이고, `load_dotenv`는 `.env` 파일 값을 환경 변수로 올리는 데 쓰입니다. `Agent`, `Task`, `Crew`, `Process`는 CrewAI 협업 구조를 만들기 위한 클래스이고, `ChatGoogleGenerativeAI`는 Gemini 계열 모델을 LangChain 인터페이스로 쓰기 위한 모델 객체입니다.
 

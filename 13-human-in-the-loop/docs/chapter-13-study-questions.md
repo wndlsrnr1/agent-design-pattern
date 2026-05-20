@@ -1,13 +1,13 @@
 # Chapter 13 Study Questions
 
-1. Why should the review policy run before the model call?
+1. 모델 호출 전에 리뷰 정책(review policy)이 실행되어야 하는 이유는 무엇인가요?
 
-   The policy is the trusted decision boundary. The model can prepare a recommendation, but review eligibility should come from explicit product and safety rules.
+   정책이 신뢰할 수 있는 결정 경계이기 때문입니다. 모델은 권장 사항을 준비할 수 있지만, 리뷰 대상 여부는 명시적인 제품 및 안전 규칙에서 나와야 합니다.
 
-2. What makes a human review request auditable?
+2. 무엇이 human review request를 감사(audit) 가능하게 만드나요?
 
-   It keeps the issue id, reviewer role, reason list, and exact model-visible prompt together.
+   이슈 id, 리뷰어 역할, 이유 목록, 그리고 정확한 모델이 볼 수 있는 prompt를 함께 유지하는 것입니다.
 
-3. Why does the routine path skip the runner?
+3. 일상적인(routine) 경로는 왜 runner를 건너뛰나요?
 
-   Routine issues should remain deterministic and cheap to test. The fake-runner test can prove that no model call happens.
+   일상적인 이슈는 결정론적이고 테스트하기 저렴해야 합니다. fake-runner 테스트는 모델 호출이 일어나지 않음을 증명할 수 있습니다.

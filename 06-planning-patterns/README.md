@@ -1,6 +1,6 @@
 # 06 Planning Patterns
 
-이 단원은 "에이전트를 어떻게 나누느냐"보다 "생각의 흐름을 어떻게 구조화하느냐"를 배우는 단원입니다.
+이 단원은 "agent를 어떻게 나누느냐"보다 "생각의 흐름을 어떻게 구조화하느냐"를 배우는 단원입니다.
 
 학습 순서는 아래처럼 가져가면 됩니다.
 
@@ -69,4 +69,4 @@ node --env-file=.env.openai-research --experimental-strip-types ./06-planning-pa
 즉, 둘 다 패턴 단원이지만 보는 포인트가 다릅니다.
 
 - planning: 구조화된 생각의 흐름
-- research: 도구를 포함한 조사와 합성의 흐름
+- research: 도구를 포함한 조사와 synthesis의 흐름

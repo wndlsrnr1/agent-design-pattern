@@ -25,7 +25,7 @@ OpenAI Agents SDK에서 `Agent`는 실행할 역할과 지시문, 사용할 mode
 자동 저장되지 않는다.
 
 왜 이 문제가 필요한가:
-OpenAI SDK의 agent 설정과 애플리케이션 state 책임을 구분해야 이 예제를 정확히 읽을 수 있기 때문입니다.
+OpenAI SDK의 agent 설정과 application state 책임을 구분해야 이 예제를 정확히 읽을 수 있기 때문입니다.
 
 ## 2단계. 3단계를 이해하기 위한 사전 지식
 
@@ -69,7 +69,7 @@ Chapter 20의 우선순위 기준이 코드에서 어떤 deterministic policy로
 `finalMessage`는 agent가 사용자에게 설명한 결과이고, `taskSnapshot`은 tool 호출로 실제 local state가 어떻게 남았는지 보여줍니다.
 
 정답:
-모델의 설명과 애플리케이션 상태 변경 결과를 함께 확인하기 위해서입니다.
+모델의 설명과 application 상태 변경 결과를 함께 확인하기 위해서입니다.
 
 왜 이 문제가 필요한가:
 Prioritization pattern은 말로 순위를 설명하는 것뿐 아니라 다음 action state를 실제로 바꾸는 패턴이기 때문입니다.
@@ -78,7 +78,7 @@ Prioritization pattern은 말로 순위를 설명하는 것뿐 아니라 다음 
 
 Chapter 20의 Prioritization은 복잡한 환경에서 agent가 제한된 자원을 어디에 먼저 쓸지 정하는 패턴입니다. 원문 예제는 Project Manager agent가 task를 만들고, urgent 여부와 담당자 정보를 해석하고, 누락된 값은 default로 채운 뒤 task board를 보여줍니다. OpenAI Agents SDK 버전에서는 이 흐름이 agent instructions와 function tool로 나뉩니다.
 
-agent는 어떤 순서로 처리할지 판단합니다. 그러나 task 생성, priority 저장, worker 저장은 `ProjectTaskManager`가 수행합니다. `tool()`은 이 둘 사이의 다리입니다. zod schema는 모델이 tool에 잘못된 priority나 worker를 넣지 못하게 계약을 좁힙니다. fake runner seam은 네트워크 없이도 prompt에 P0/P1/Worker A policy가 들어갔는지, state snapshot이 기대대로 남는지 확인하게 해 줍니다. 이 구조 때문에 학습자는 OpenAI SDK agent loop와 애플리케이션 상태 관리의 경계를 함께 볼 수 있습니다.
+agent는 어떤 순서로 처리할지 판단합니다. 그러나 task 생성, priority 저장, worker 저장은 `ProjectTaskManager`가 수행합니다. `tool()`은 이 둘 사이의 다리입니다. zod schema는 모델이 tool에 잘못된 priority나 worker를 넣지 못하게 계약을 좁힙니다. fake runner seam은 네트워크 없이도 prompt에 P0/P1/Worker A policy가 들어갔는지, state snapshot이 기대대로 남는지 확인하게 해 줍니다. 이 구조 때문에 학습자는 OpenAI SDK agent loop와 application 상태 관리의 경계를 함께 볼 수 있습니다.
 
 ### 이해 확인 문제
 문제:

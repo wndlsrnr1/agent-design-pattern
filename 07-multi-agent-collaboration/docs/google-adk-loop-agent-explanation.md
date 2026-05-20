@@ -1,6 +1,6 @@
 # Google ADK LoopAgent Code Explanation
 
-확인한 범위: the Agentic Design Patterns book Chapter 7, PDF 123-124쪽의 Google ADK `LoopAgent` 코드 예시입니다.
+확인한 범위: Agentic Design Patterns 책 7장, PDF 123-124쪽의 Google ADK `LoopAgent` 코드 예시입니다.
 
 ## 1단계. 코드 이해를 위한 가장 기초 개념
 
@@ -62,7 +62,7 @@ loop가 무한히 돌지 않도록 최대 10번까지만 반복하게 하는 안
 
 ## 3단계. 선택한 코드 범위에 대한 쉬운 설명
 
-선택한 코드 범위는 the Agentic Design Patterns book Chapter 7, PDF 123-124쪽의 LoopAgent 예시 전체입니다. 확인한 코드 블록은 imports, `ConditionChecker` class, `_run_async_impl`, state 조회, 완료 여부 분기, `process_step`, `poller = LoopAgent(...)`, 반복 동작 주석입니다.
+선택한 코드 범위는 Agentic Design Patterns 책 7장, PDF 123-124쪽의 LoopAgent 예시 전체입니다. 확인한 코드 블록은 imports, `ConditionChecker` class, `_run_async_impl`, state 조회, 완료 여부 분기, `process_step`, `poller = LoopAgent(...)`, 반복 동작 주석입니다.
 
 먼저 import 블록은 비동기 실행과 ADK agent, event 관련 요소를 가져옵니다. `asyncio`는 비동기 실행을 위한 표준 모듈입니다. 이 코드 조각에서는 직접 실행부가 보이지 않지만, 비동기 agent workflow와 관련된 맥락을 보여줍니다. `LoopAgent`, `LlmAgent`, `BaseAgent`는 agent 종류이고, `Event`, `EventActions`는 실행 중 발생하는 출력과 제어 신호를 표현합니다.
 

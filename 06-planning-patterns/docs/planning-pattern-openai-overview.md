@@ -19,7 +19,7 @@
 대응 관계는 아래처럼 보면 됩니다.
 
 - `Agent` → `new Agent(...)`
-- `Task` → `runner.run(agent, input)` 호출 시 넘기는 프롬프트
+- `Task` → `runner.run(agent, input)` 호출 시 넘기는 prompt
 - `Crew(process=sequential)` → TypeScript 함수 안에서 `await`로 순차 실행
 - `expected_output` → 최종 출력 포맷 함수와 결과 타입
 
@@ -39,7 +39,7 @@
 
 이 구조의 장점은 명확합니다.
 
-- planning 패턴의 핵심이 코드에서 바로 보입니다
+- planning pattern의 핵심이 코드에서 바로 보입니다
 - CrewAI의 sequential 감각을 자연스럽게 유지합니다
 - 초보자가 따라칠 때 "무슨 데이터가 다음 단계로 넘어가는지"를 놓치지 않습니다
 
@@ -78,7 +78,7 @@
 
 ## 6. 이 단원이 끝나면 이해해야 하는 것
 
-이 코드는 "에이전트 둘이 협업한다"보다 "중간 산출물을 명시적 인터페이스로 다룬다"는 감각을 익히기 위한 예제입니다.  
+이 코드는 "agent 둘이 협업한다"보다 "중간 산출물을 명시적 인터페이스로 다룬다"는 감각을 익히기 위한 예제입니다.  
 Planning pattern을 잘 이해하면 다음 패턴들에서도 같은 질문을 할 수 있어야 합니다.
 
 - 중간 산출물은 무엇인가

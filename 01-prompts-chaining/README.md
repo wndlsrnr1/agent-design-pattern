@@ -2,12 +2,12 @@
 
 ## Setup
 
-1. Fill `.env.modules` with:
+1. `.env.modules`에 다음을 채워주세요:
    - `API_KEY`
    - `BASE_URL`
    - `MODEL`
 
-2. Install dependencies:
+2. 종속성을 설치하세요:
 
 ```bash
 npm install
@@ -32,7 +32,7 @@ node --env-file=.env.modules --experimental-strip-types ./01-prompts-chaining/co
 node --env-file=.env.modules --experimental-strip-types ./01-prompts-chaining/multimodal-multistep-reasoning.workflow.ts
 ```
 
-Optional CLI input examples:
+선택적 CLI input 예시:
 
 ```bash
 node --env-file=.env.modules --experimental-strip-types ./01-prompts-chaining/information-processing.workflow.ts -- https://en.wikipedia.org/wiki/Artificial_intelligence
